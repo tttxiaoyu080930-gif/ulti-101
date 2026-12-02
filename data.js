@@ -140,21 +140,63 @@ window.HANDBOOK = {
       "media": []
     },
     {
+      "id": "backhand",
+      "unit": 2,
+      "title": "BACKHAND: grip, step, snap",
+      "lead": "A reliable flat backhand is one of our two essential throws.",
+      "viz": "backhand",
+      "pages": [
+        10
+      ],
+      "body": "<h2>Build the basic throw first</h2><p>Use the backhand for controlled short passes, swings and longer throws once your release is consistent. Start with a flat flight to a reachable target.</p><h2>Grip and release</h2><p>Put your thumb on top and curl all four fingers around the rim. Keep a firm, comfortable grip. For a right-handed thrower, keep the left pivot foot planted and step across with the right foot. Turn the throwing shoulder toward the target, bring the disc across your body and finish with a wrist snap.</p><p>Keep the disc level through the release and let the hand follow toward the target. Smooth spin matters more than a large arm swing. Left-handed players mirror the movement.</p><h2>Partner practice</h2><p>Begin about 5 metres apart. Aim for ten clean, catchable passes before increasing the distance. If the disc wobbles, shorten the motion and work on spin. If it climbs or dives, check the nose angle. Add a legal mark after the flat pass is reliable.</p><p><a href=\"https://usaultimate.org/wp-content/uploads/2020/09/USAU-cue-cards_final-set1.pdf#page=2\" target=\"_blank\" rel=\"noopener\">Technique reference: USA Ultimate backhand cue card</a></p>",
+      "steps": [
+        "Grip: thumb above; four fingers curled around the rim.",
+        "Step: keep the left pivot planted; step across with the right foot.",
+        "Snap: release flat toward the target and follow through.",
+        "Receive: partner meets a controlled pass; reset and repeat."
+      ],
+      "cue": "Our priority is a repeatable, flat backhand. Add distance only while keeping control.",
+      "quiz": null,
+      "media": [
+        "basics"
+      ]
+    },
+    {
+      "id": "forehand",
+      "unit": 2,
+      "title": "FOREHAND: the flick",
+      "lead": "The second essential throw opens the other side of the field.",
+      "viz": "forehand",
+      "pages": [
+        11
+      ],
+      "body": "<h2>Use the forehand side</h2><p>A forehand, or flick, releases on the throwing-hand side. Together, a reliable backhand and forehand let you use both sides, keep the disc moving and reach the available lane.</p><h2>Grip and release</h2><p>Place the middle finger against the inside rim, with the index finger underneath for support and the thumb above. The index finger can sit beside the middle finger or spread slightly for stability.</p><p>For a right-handed thrower, keep the left pivot foot planted and step out to the right. Hold the palm upward, keep the elbow slightly bent and use a compact forearm motion with a quick wrist snap. Release the disc level toward the target; avoid rolling the palm over. Left-handed players mirror the movement.</p><h2>Partner practice</h2><p>Start about 5 metres apart with short, smooth flicks. Aim for ten catchable passes before adding distance. For wobble, check finger pressure against the rim and a clean wrist snap. For unwanted curve, check the release angle. Then practise a backhand fake, pivot and forehand pass around a legal mark.</p><p><a href=\"https://usaultimate.org/wp-content/uploads/2020/11/USAU_TeachingManual.pdf\" target=\"_blank\" rel=\"noopener\">Technique reference: USA Ultimate teaching manual</a></p>",
+      "steps": [
+        "Grip: middle finger on the inner rim; index supports; thumb above.",
+        "Step: keep the left pivot planted; step right into the open lane.",
+        "Flick: palm up, compact motion, quick wrist snap and level release.",
+        "Receive: partner meets the pass; return with the same controlled technique."
+      ],
+      "cue": "Train backhand and forehand every practice. Spin, accuracy and a catchable pass come before power.",
+      "quiz": null,
+      "media": [
+        "basics"
+      ]
+    },
+    {
       "id": "hucks",
       "unit": 2,
       "title": "The huck lab",
       "lead": "Match the flight to the runner, the landing space and the wind.",
       "viz": "huck",
       "pages": [
-        10,
-        11,
         12,
         13,
         14,
         15,
         16
       ],
-      "body": "<p>A huck is a long pass into deep space. A <strong>chase</strong> leads a running receiver; a <strong>sky</strong> asks them to time a high catch. An open landing lane and a cutter who can read the flight matter more than the name of the throw.</p><p>Choose a throw below to compare its overhead route with its height profile. These are our training profiles, not guaranteed flight shapes. Accuracy comes from practice; wind direction, release angle, speed and distance all change the result.</p><h2>Throw into a window</h2><p>Read the cutter’s commitment and lead into free space. A slower float needs more time and can drift. A fast blade demands an early read. Build reliable backhand and forehand skills before choosing advanced releases.</p>",
+      "body": "<p><strong>Master the basic <a href=\"#backhand\">BACKHAND</a> and <a href=\"#forehand\">FOREHAND</a> first.</strong> These are our primary throwing skills. The four profiles here are later options once the ordinary flat throws are reliable.</p><p>A huck is a long pass into deep space. A <strong>chase</strong> leads a running receiver; a <strong>sky</strong> asks them to time a high catch. An open landing lane and a cutter who can read the flight matter more than the name of the throw.</p><p>Choose a throw below to compare its overhead route with its height profile. These are our training profiles, not guaranteed flight shapes. Accuracy comes from practice; wind direction, release angle, speed and distance all change the result.</p><h2>Throw into a window</h2><p>Read the cutter’s commitment and lead into free space. A slower float needs more time and can drift. A fast blade demands an early read. Build reliable backhand and forehand skills before choosing advanced releases.</p>",
       "steps": [
         "Read the cutter and identify the landing space.",
         "Release into the open lane.",
@@ -164,7 +206,6 @@ window.HANDBOOK = {
       "cue": "Test the flight in today’s wind. No throw is automatically safe in every condition.",
       "quiz": null,
       "media": [
-        "airbounce",
         "hammer"
       ]
     },
@@ -286,14 +327,14 @@ window.HANDBOOK = {
         24,
         26
       ],
-      "body": "<p>The line leader calls <strong>2</strong>. From the stack, <strong>7</strong> fakes backhand and cuts IN at about 45° toward the forehand side. The handler releases a forehand as 7 commits, leading into a backfield reception near the handlers.</p><p><strong>6 fakes left first, then fakes IN</strong> toward the forehand side. Plant sharply and run straight deep. Time that commitment so 7 can catch, turn upfield and huck promptly into the end zone.</p><p>The remaining cutters preserve both passing lanes and occupy their defenders. If either window closes, protect possession and reconnect to a reset.</p>",
+      "body": "<p>The line leader calls <strong>2</strong>. From the stack, <strong>7</strong> fakes backhand and cuts IN at about 45° toward the forehand side. The handler releases a forehand as 7 commits, leading into a backfield reception near the handlers.</p><p><strong>6 fakes left first, then fakes IN</strong> toward the forehand side. Plant sharply and run straight deep. Time that commitment so 7 can catch, turn upfield and huck promptly into the end zone.</p><p>The remaining cutters preserve both passing lanes and occupy their defenders. If either window closes, protect possession and reconnect to a reset.</p><h2>One continuous exchange</h2><p>6 makes the left fake and IN fake while 7 is coming toward the disc. <strong>6 plants and starts the straight deep run almost as 7 catches.</strong> 7 turns and hucks promptly into the running lane; 6 does not wait for 7 to settle before starting.</p>",
       "steps": [
-        "Leader calls 2. 7 and 6 find their starting positions.",
-        "7 fakes backhand, then cuts diagonally IN to forehand.",
-        "1 leads the forehand; 7 receives in the backfield.",
-        "6 fakes left, then fakes IN toward forehand.",
-        "6 plants sharply and goes straight deep; 7 hucks promptly.",
-        "6 runs onto the disc in the end zone."
+        "Start in the stack. The line leader calls tactic 2.",
+        "7 fakes backhand left while 6 begins the left fake.",
+        "7 cuts 45° IN toward forehand; the handler passes. 6 fakes IN.",
+        "Almost together: 7 catches and 6 plants, turns sharply and commits straight deep.",
+        "7 turns and hucks promptly while 6 accelerates deep.",
+        "6 attacks the catch space and keeps control through the catch."
       ],
       "cue": "Do not skip 6’s first left fake. Fake left, fake IN, then commit straight deep.",
       "quiz": null,
@@ -429,7 +470,7 @@ window.HANDBOOK = {
     {
       "id": "positioning",
       "unit": 4,
-      "title": "Legal positioning · 合理卡位",
+      "title": "Legal cutter positioning",
       "lead": "Win a legitimate open position first. Keep it non-contact.",
       "viz": "position",
       "pages": [
@@ -516,18 +557,6 @@ window.HANDBOOK = {
   ],
   "profiles": [
     {
-      "kind": "backhandBounce",
-      "title": "Backhand air bounce",
-      "summary": "A low backhand release with a brief dip, followed by lift and a floating finish. The intended lane has little sideways bend, giving a deep runner space to chase.",
-      "pace": "Medium",
-      "control": "High placement",
-      "bend": "Low",
-      "wind": "Calm",
-      "use": "Lead a straight deep run. Place the disc ahead of cutter 7 so the receiver can keep running onto it; the rise and float create time to close the distance.",
-      "windDetail": "Start in calm conditions. Rising, floating flights are sensitive to gusts and to the disc angle presented to the wind.",
-      "cue": "Backhand grip / low release / touch"
-    },
-    {
       "kind": "backhandHigh",
       "title": "Backhand high float",
       "summary": "A raised backhand release that carries on a shallow, floating descent. In this profile, touch and placement give a receiver time to attack a high catch.",
@@ -550,18 +579,6 @@ window.HANDBOOK = {
       "use": "Send cutter 7 on a chase into the right corner. For a right-handed hammer, allow for the left-to-right arc rather than aiming a straight line at the receiver's starting position.",
       "windDetail": "Use a light-to-moderate wind profile only after testing the throw. Wind direction changes the required aim, release angle and power; an overhead flight can be strongly affected.",
       "cue": "Forehand grip / overhead / upside down"
-    },
-    {
-      "kind": "forehandBounce",
-      "title": "Forehand air bounce",
-      "summary": "The forehand-side counterpart to the backhand air bounce: a low release, a brief dip, then a rising float. The practice flight is moderately paced with little sideways bend.",
-      "pace": "Medium",
-      "control": "High placement",
-      "bend": "Low",
-      "wind": "Calm",
-      "use": "Lead a straight deep run on the forehand side. Cutter 7 chases into the space ahead; choose the side that gives the thrower a clear lane and the cutter room to run.",
-      "windDetail": "Start in calm conditions. Treat the rise and hang time as a wind-sensitive touch flight, and test the release before extending the distance.",
-      "cue": "Forehand grip / low release / touch"
     },
     {
       "kind": "blade",
@@ -616,14 +633,6 @@ window.HANDBOOK = {
     }
   ],
   "media": {
-    "airbounce": {
-      "title": "Air-bounce technique",
-      "creator": "Rowan McDonnell",
-      "type": "youtube",
-      "id": "5GNUTfCRLII",
-      "url": "https://www.youtube.com/watch?v=5GNUTfCRLII",
-      "note": "Watch the low release, initial dip and lift. Compare real technique with the schematic flight."
-    },
     "hammer": {
       "title": "Hammer release and footwork",
       "creator": "Ultimate Rob",

@@ -10,7 +10,7 @@ Open `index.html` locally, or serve this folder with `python3 -m http.server 808
 
 ## Contents and controls
 
-24 chapters; play/pause, previous/next steps, scrubber, speed controls; six huck profiles with separate overhead and height views; five catch techniques; corrected Mr. John's tactics; defensive angles; boundary cases; rules; three quick checks; browser-local reading progress; full 36-page PDF.
+26 chapters; play/pause, previous/next steps, scrubber, speed controls; two essential throwing lessons; four huck profiles with separate overhead and height views; five catch techniques; corrected Mr. John's tactics; defensive angles; boundary cases; rules; three quick checks; browser-local reading progress; full 36-page PDF.
 
 Core content uses only local HTML, CSS, JavaScript and SVG. YouTube and GIPHY embeds are optional and only connect after a click. Source links remain available if embeds fail or a network blocks the media. Third-party videos have not been downloaded or converted into GIFs.
 
