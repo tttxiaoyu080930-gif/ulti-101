@@ -17,6 +17,7 @@ Core content uses only local HTML, CSS, JavaScript and SVG. YouTube and GIPHY em
 ## Edit
 
 - `data.js`: chapter prose, huck profiles, catch cues and media credits.
+- `i18n.js`: Chinese translations for the chapters, profiles, catches, media notes and interface strings.
 - `app.js`: original SVG animations and browser controls.
 - `styles.css`: responsive design.
 - `assets/ULTI_101.pdf`: complete PDF edition.
